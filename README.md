@@ -14,7 +14,7 @@ Before installing this project, ensure you have the following installed on your 
 ### 1. Clone the Repository
 
 ```bash
-git clone <repository-url>
+git clone git@github.com:PatrickConcepcion/slot-machine-frontend.git
 cd slot-machine-frontend
 ```
 ### 2. Install Dependencies
